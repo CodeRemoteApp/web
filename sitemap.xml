@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 	<url>
 		<loc>https://coderemoteapp.github.io/web/</loc>
-		<lastmod>2026-11-07</lastmod>
+		<lastmod>2026-12-06</lastmod>
 		<xhtml:link rel="alternate" hreflang="en" href="https://coderemoteapp.github.io/web/"/>
 		<xhtml:link rel="alternate" hreflang="vi" href="https://coderemoteapp.github.io/web/vi/"/>
 		<xhtml:link rel="alternate" hreflang="ja" href="https://coderemoteapp.github.io/web/ja/"/>
@@ -12,7 +12,7 @@
 	</url>
 	<url>
 		<loc>https://coderemoteapp.github.io/web/vi/</loc>
-		<lastmod>2026-11-07</lastmod>
+		<lastmod>2026-12-06</lastmod>
 		<xhtml:link rel="alternate" hreflang="en" href="https://coderemoteapp.github.io/web/"/>
 		<xhtml:link rel="alternate" hreflang="vi" href="https://coderemoteapp.github.io/web/vi/"/>
 		<xhtml:link rel="alternate" hreflang="ja" href="https://coderemoteapp.github.io/web/ja/"/>
@@ -22,7 +22,7 @@
 	</url>
 	<url>
 		<loc>https://coderemoteapp.github.io/web/ja/</loc>
-		<lastmod>2026-11-07</lastmod>
+		<lastmod>2026-12-06</lastmod>
 		<xhtml:link rel="alternate" hreflang="en" href="https://coderemoteapp.github.io/web/"/>
 		<xhtml:link rel="alternate" hreflang="vi" href="https://coderemoteapp.github.io/web/vi/"/>
 		<xhtml:link rel="alternate" hreflang="ja" href="https://coderemoteapp.github.io/web/ja/"/>
@@ -32,7 +32,7 @@
 	</url>
 	<url>
 		<loc>https://coderemoteapp.github.io/web/zh-hans/</loc>
-		<lastmod>2026-11-07</lastmod>
+		<lastmod>2026-12-06</lastmod>
 		<xhtml:link rel="alternate" hreflang="en" href="https://coderemoteapp.github.io/web/"/>
 		<xhtml:link rel="alternate" hreflang="vi" href="https://coderemoteapp.github.io/web/vi/"/>
 		<xhtml:link rel="alternate" hreflang="ja" href="https://coderemoteapp.github.io/web/ja/"/>
@@ -42,7 +42,7 @@
 	</url>
 	<url>
 		<loc>https://coderemoteapp.github.io/web/es/</loc>
-		<lastmod>2026-11-07</lastmod>
+		<lastmod>2026-12-06</lastmod>
 		<xhtml:link rel="alternate" hreflang="en" href="https://coderemoteapp.github.io/web/"/>
 		<xhtml:link rel="alternate" hreflang="vi" href="https://coderemoteapp.github.io/web/vi/"/>
 		<xhtml:link rel="alternate" hreflang="ja" href="https://coderemoteapp.github.io/web/ja/"/>
@@ -452,7 +452,7 @@
 	</url>
 	<url>
 		<loc>https://coderemoteapp.github.io/web/privacy.html</loc>
-		<lastmod>2026-11-07</lastmod>
+		<lastmod>2026-12-06</lastmod>
 	</url>
 	<url>
 		<loc>https://coderemoteapp.github.io/web/terms.html</loc>

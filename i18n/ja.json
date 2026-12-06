@@ -67,10 +67,6 @@
 		"en": "Open source",
 		"text": "オープンソース"
 	},
-	"05dfd4d4": {
-		"en": "The app and the CLI have no analytics, no tracking, no ads. Your files and commands never reach us.",
-		"text": "アプリにも CLI にも、分析、トラッキング、広告はありません。ファイルやコマンドが私たちに届くことはありません。"
-	},
 	"15847cb9": {
 		"en": "Nothing collected",
 		"text": "何も収集しません"
@@ -1746,5 +1742,9 @@
 	"8369a488": {
 		"en": "<small>Get it on</small>Google Play",
 		"text": "<small>手に入れよう</small>Google Play"
+	},
+	"256c0dc3": {
+		"en": "The app and the CLI have no analytics and no tracking. Your files and commands never reach us.",
+		"text": "アプリにも CLI にも、分析やトラッキングはありません。ファイルやコマンドが私たちに届くことはありません。"
 	}
 }

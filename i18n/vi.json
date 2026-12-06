@@ -67,10 +67,6 @@
 		"en": "Open source",
 		"text": "Mã nguồn mở"
 	},
-	"05dfd4d4": {
-		"en": "The app and the CLI have no analytics, no tracking, no ads. Your files and commands never reach us.",
-		"text": "App và CLI không có analytics, không theo dõi, không quảng cáo. Tệp và lệnh của bạn không bao giờ đến chỗ chúng tôi."
-	},
 	"15847cb9": {
 		"en": "Nothing collected",
 		"text": "Không thu thập gì"
@@ -1746,5 +1742,9 @@
 	"8369a488": {
 		"en": "<small>Get it on</small>Google Play",
 		"text": "<small>Tải nội dung trên</small>Google Play"
+	},
+	"256c0dc3": {
+		"en": "The app and the CLI have no analytics and no tracking. Your files and commands never reach us.",
+		"text": "App và CLI không có analytics, không theo dõi. Tệp và lệnh của bạn không bao giờ đến chỗ chúng tôi."
 	}
 }

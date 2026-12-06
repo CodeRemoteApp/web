@@ -67,10 +67,6 @@
 		"en": "Open source",
 		"text": "Código abierto"
 	},
-	"05dfd4d4": {
-		"en": "The app and the CLI have no analytics, no tracking, no ads. Your files and commands never reach us.",
-		"text": "Ni la app ni la CLI tienen analíticas, rastreo ni anuncios. Tus archivos y comandos nunca llegan a nosotros."
-	},
 	"15847cb9": {
 		"en": "Nothing collected",
 		"text": "No recopilamos nada"
@@ -1746,5 +1742,9 @@
 	"8369a488": {
 		"en": "<small>Get it on</small>Google Play",
 		"text": "<small>Disponible en</small>Google Play"
+	},
+	"256c0dc3": {
+		"en": "The app and the CLI have no analytics and no tracking. Your files and commands never reach us.",
+		"text": "Ni la app ni la CLI tienen analíticas ni rastreo. Tus archivos y comandos nunca llegan a nosotros."
 	}
 }
